@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tim Berners-Lee</title>
+
+    <style>
+        .titulo {
+            text-align: center;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            font-size: 40px;
+        }
+
+        .foto1 {
+            position: absolute;
+            left: 50px;
+            top: 300px;
+            width: 530px;
+            height: 600px;
+            border-radius: 15px;
+            box-shadow: 0px 5px 50px rgb(0, 0, 0, 1);
+        }
+
+        .h1-1 {
+            position: absolute;
+            top: 270px;
+            left: 650px;
+            font-size: 50px;
+        }
+
+        .p {
+            position: absolute;
+            left: 660px;
+            top: 330px;
+            width: 1230px;
+            font-size: 40px;
+        }
+
+        .html {
+            position: absolute;
+            top: 2000px;
+            height: 450px;
+        }
+
+        .http {
+            position: absolute;
+            top: 2000px;
+            height: 450px;
+            left: 700px;
+        }
+
+        .url {
+            position: absolute;
+            top: 1950px;
+            height: 450px;
+            right: 0px;
+        }
+
+        .foto2 {
+            position: absolute;
+            right: 50px;
+            top: 1100px;
+            width: 650px;
+            height: 680px;
+            border-radius: 15px;
+            border-radius: 15px;
+            box-shadow: 0px 5px 50px rgb(0, 0, 0, 1);
+        }
+
+        .h1-2 {
+            position: absolute;
+            top: 1120px;
+            left: 45px;
+            font-size: 55px;
+        }
+
+        .p2 {
+            position: absolute;
+            top: 1200px;
+            left: 60px;
+            font-size: 50px;
+            width: 970px;
+        }
+
+        .text-hmtl {
+            position: absolute;
+            top: 1830px;
+            left: 10px;
+            font-size: 35px;
+            width: 500px; 
+            text-align: center;
+        }
+
+        .text-http {
+            position: absolute;
+            top: 1850px;
+            left: 580px;
+            font-size: 35px;
+            width: 700px;
+            text-align: center;
+        }
+
+        .text-url {
+            position: absolute;
+            top: 1850px;
+            right: 30px;
+            font-size: 35px;
+            width: 500px;
+            text-align: center;
+        }
+
+        .h1-3 {
+            position: absolute;
+            top: 2500px;
+            left: 45px;
+            font-size: 55px;
+        }
+
+        .p3 {
+            position: absolute;
+            top: 2560px;
+            left: 45px;
+            font-size: 40px;
+        }
+
+        .h1-4 {
+            position: absolute;
+            top: 2950px;
+            left: 45px;
+            font-size: 55px;
+        }
+
+        .p4 {
+            position: absolute;
+            top: 3040px;
+            left: 45px;
+            font-size: 40px;
+            width: 900px;
+        }
+
+        .p5 {
+            position: absolute;
+            top: 3390px;
+            left: 45px;
+            font-size: 40px;
+            width: 900px;
+        }
+
+        .foto3 {
+            position: absolute;
+            top: 2900px;
+            right: 50px;
+            height: 450px;
+            border-radius: 15px;
+            border-radius: 15px;
+            box-shadow: 0px 5px 50px rgb(0, 0, 0, 1);
+        }
+
+        .foto4 {
+            position: absolute;
+            top: 3400px;
+            right:70px;
+            height: 450px;
+            border-radius: 15px;
+            border-radius: 15px;
+            box-shadow: 0px 5px 50px rgb(0, 0, 0, 1);
+        }
+    
+        .h1-5 {
+            position: absolute;
+            top: 4000px;
+            left: 500px;
+            text-align: center;
+            font-size: 60px;
+        }
+
+        .h2-2 {
+            position: absolute;
+            top: 4505px;
+            left: 185px;
+            font-size: 45px;
+            text-align: center;
+        }
+
+        .p2-2 {
+            position: absolute;
+            top: 4568px;
+            left: 95px;
+            font-size: 30px;
+            width: 300px;
+            text-align: center;
+        }
+
+        .h2-3 {
+            position: absolute;
+            top: 4505px;
+            left: 615px;
+            font-size: 45px;
+            text-align: center;
+        }
+
+        .p2-3 {
+            position: absolute;
+            top: 4568px;
+            left: 530px;
+            font-size: 30px;
+            width: 300px;
+            text-align: center;
+        }
+
+        .h2-4 {
+            position: absolute;
+            top: 4505px;
+            right: 620px;
+            font-size: 45px;
+            text-align: center;
+        }
+
+        .p2-4 {
+            position: absolute;
+            top: 4568px;
+            right: 530px;
+            font-size: 30px;
+            width: 300px;
+            text-align: center;
+        }
+
+        .h2-5 {
+            position: absolute;
+            top: 4505px;
+            right: 200px;
+            font-size: 45px;
+            text-align: center;
+        }
+
+        .p2-5 {
+            position: absolute;
+            top: 4568px;
+            right: 100px;
+            font-size: 30px;
+            width: 300px;
+            text-align: center;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .linha-tempo {
+            position: absolute;
+            top: 3900px;
+            left: 120px;
+            height: 1100px;
+        }
+
+        .fonte {
+            font-family: Arial, Helvetica, sans-serif;
+            color: white;
+        }
+
+        .h1-6 {
+            position: absolute;
+            left: 30px;
+            top: 4900px;
+            font-size: 55px;
+        }
+
+        .ul {
+            position: absolute;
+
+            top: 5000px;
+            font-size: 40px;
+            width: 935px;
+        }
+
+        .damn {
+            position: absolute;
+            top: 4930px;
+            right: 40px;
+            height: 580px;
+            border-radius: 15px;
+            border-radius: 15px;
+            box-shadow: 0px 5px 50px rgb(0, 0, 0, 1);
+        }
+
+        .edmundo {
+            position: absolute;
+            top: 5850px;
+            left: 150px;
+            height: 900px;
+        }
+
+        .audio {
+            position: absolute;
+            top: 6800px;
+            left: 800px;
+        }
+
+        .sabo {
+            position: absolute;
+            right: 15px;
+            top: 40px;
+            height: 180px;
+        }
+
+        body {
+            background: linear-gradient(135deg, #111111 -15%, #0055FF 80%, #00A8FF 100%);
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+        }
+
+    </style>
+</head>
+<body class="body">
+<div class="fonte">
+    <div class="titulo">
+        <h1>Tim Berners-Lee: O pai da Web</h1>
+        <img src="eu sabo.jfif" class="sabo">
+    </div>
+
+    <div class="borda">
+        <h1 class="h1-1">Quem foi Tim Berners-Lee ?</h1>
+        <p class="p">Tim Berners-Lee é um cientista da computação britânico, nascido em Londres no dia 8 de junho de 1955. Criado por pais matemáticos que trabalharam nos primeiros computadores do mundo, ele cresceu cercado pela tecnologia. Na década de 1980, quando começou a trabalhar no CERN (Organização Europeia para a Investigação Nuclear), percebeu um grande problema: os computadores já existiam e a internet também, mas as informações ficavam presas em sistemas diferentes, dificultando o compartilhamento de arquivos entre cientistas. Para resolver esse desafio, ele criou a World Wide Web (WWW) em 1989, permitindo que pessoas de qualquer lugar do mundo pudessem acessar informações de forma simples e rápida.</p>
+    </div>
+        <img src="foto 1 veio.jfif" class="foto1">
+    <div>
+        <img src="foto veio 2.jfif" class="foto2">
+        <h1 class="h1-2">A grande contribuição de Tim Berners-Lee</h1>
+        <p class="p2">Tim Berners-Lee criou a World Wide Web (WWW) em 1989, enquanto trabalhava no CERN. Para que a Web funcionasse, ele desenvolveu três tecnologias fundamentais que utilizamos até hoje. Essas três tecnologias se tornaram a base da Web moderna e continuam sendo utilizadas diariamente por bilhões de pessoas.</p>
+    </div>
+
+    <div>
+        <p class="text-hmtl">A linguagem utilizada para escrever e organizar as páginas da internet.</p>
+        <p class="text-http">O protocolo que permite que computadores conversem entre si e troquem informações pela Web.</p>
+        <p class="text-url">URL (ou URI): o endereço que digitamos para acessar um site ou página específica na internet.</p>
+        <img src="HTML5_logo_and_wordmark.svg.png" class="html" >
+        <img src="http.png" class="http">
+        <img src="www.png" class="url">
+        <h1 class="h1-3">Como funciona:</h1>
+        <p class="p3">Imagine a internet antiga como uma enorme biblioteca cheia de livros guardados em salas diferentes. Para encontrar uma informação, era preciso saber exatamente onde ela estava. Tim Berners-Lee criou o conceito de hipertexto, conhecido hoje como link. Com ele, as páginas passaram a ser conectadas umas às outras. Assim, ao clicar em um link, o usuário pode acessar instantaneamente outra página, mesmo que ela esteja armazenada em um computador localizado em outro país. Isso tornou a navegação muito mais rápida, prática e acessível.</p>
+    </div>
+
+    <div>
+        <h1 class="h1-4">Desafios e Representatividade</h1>
+        <p class="p4"><b>Dificuldades enfrentadas:</b> No início, seu chefe no CERN achou a ideia "vaga, mas emocionante", e ele teve dificuldades para convencer as pessoas a adotarem o sistema. O maior desafio técnico foi fazer computadores de marcas e sistemas operacionais totalmente diferentes conversarem entre si sem dar erro.</p>
+        <p class="p5"><b>Importância para a sociedade e computação:</b> Tim Berners-Lee tomou uma decisão que mudou o mundo: ele se recusou a patentear sua invenção. Ele abriu a Web para o mundo de graça, sem cobrar royalties. Se ele tivesse cobrado para as pessoas usarem a WWW, a internet hoje seria privada, cara e limitada. Ele transformou a informação em um direito global, permitindo o nascimento de redes sociais, comércio eletrônico, pesquisas escolares e a comunicação instantânea que temos hoje.</p>
+        <img src="foto veio 3.jpg" class="foto3">
+        <img src="foto veio4.jfif" class="foto4">
+    </div>
+
+    <div>
+        <h1 class="h1-6">Curiosades do Lil Bro</h1>
+        <img src="damn.png" class="damn">
+        <ol class="ul">
+            <li>Em 2004, ele foi condecorado pela Rainha Elizabeth II e ganhou o título oficial de Sir Tim Berners-Lee.</li>
+            <br>
+            <li>O primeiro site da história, criado por ele em 1991 para explicar o que era a Web, continua ativo no link original até hoje.</li>
+            <br>
+            <li>Na abertura dos Jogos Olímpicos de Londres em 2012, ele apareceu programando ao vivo no meio do estádio.</li>
+        </ol>
+    </div>
+
+    <div>
+        <h1 class="h1-5">Linha do tempo do Tim Berners-Lee</h1>
+        <img src="linha tempo.png" class="linha-tempo">
+
+        <h2 class="h2-2">1955:</h2>
+        <p class="p2-2">Nascimento em Londres</p>
+
+        <h2 class="h2-3">1989:</h2>
+        <p class="p2-3">Escreve a proposta da World Wide Web no CERN.</p>
+        
+        <h2 class="h2-4">1991:</h2>
+        <p class="p2-4">A primeira página web fica online para o público.</p>
+
+        <h2 class="h2-5">1994:</h2>
+        <p class="p2-5">Funda o W3C (consórcio que cuida dos padrões da internet até hoje).</p>
+    </div>
+
+    <img src="edmundo.png" class="edmundo">
+
+    <audio controls class="audio">
+    <source src="Eu Quero Tchu, Eu Quero Tcha (Ao Vivo) - João Lucas & Marcelo (youtube).mp3" type="audio/mpeg">
+    Seu navegador não suporta a tag de áudio.
+    </audio>
+</div>
+</body>
+</html>
